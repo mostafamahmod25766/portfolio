@@ -138,6 +138,33 @@ section{padding:72px 0}
 .contact-card a:hover{text-decoration:underline}
 footer{background:var(--navy-deep);color:#aab0e8;padding:26px 0 40px;font-size:.9rem;border-top:1px solid rgba(255,255,255,.12)}
 footer a{color:#fff}
+
+/* PHOTOS / SCREENSHOTS / GALLERY */
+.hero-layout{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:center;padding:72px 0 64px}
+.hero-layout .hero-in{padding:0;max-width:760px}
+.hero-photo{margin:0;border:4px solid var(--pink);border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);background:#fff}
+.hero-photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.hero-photo figcaption{background:rgba(11,16,51,.92);color:#fff;padding:10px 14px;font-weight:700;font-size:.92rem}
+@media(max-width:900px){.hero-layout{grid-template-columns:1fr;padding:52px 0 48px}.hero-photo{max-width:360px}}
+.case figure,.shot{margin:6px 0}
+.case figure a,.gallery a,.shot a{display:block;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b1033}
+.case figure img,.shot img{width:100%;height:auto}
+.case figcaption,.shot figcaption,.gallery figcaption{font-size:.82rem;color:var(--muted);margin-top:6px;font-weight:600}
+.featured figcaption{color:#c9cdf5}
+.case-shots{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:700px){.case-shots{grid-template-columns:1fr}}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:960px){.gallery{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.gallery{grid-template-columns:repeat(2,1fr)}}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.links-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.links-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.links-grid{grid-template-columns:1fr}}
+.link-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-decoration:none;display:block}
+.link-card b{display:block;font-size:1.02rem;margin-bottom:6px}
+.link-card span{color:var(--muted);font-size:.9rem;word-break:break-word}
+.link-card:hover{border-color:var(--pink)}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -152,6 +179,8 @@ footer a{color:#fff}
       <a href="#work">Campaigns</a>
       <a href="#experience">Experience</a>
       <a href="#partners">Partners</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#links">Links &amp; Files</a>
       <a class="nav-cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -161,7 +190,7 @@ footer a{color:#fff}
 <div class="hero" id="top">
   <img class="hero-bg" src="assets/hero-wave.webp" alt="" />
   <div class="hero-shade"></div>
-  <div class="wrap hero-in">
+  <div class="wrap hero-layout"><div class="hero-in">
     <span class="eyebrow">◂ Media Buyer ▸</span>
     <h1>Mostafa <span class="thin">Mahmoud</span></h1>
     <div class="hero-role">Media Buyer — TikTok · Meta · Instagram · Facebook</div>
@@ -182,6 +211,8 @@ footer a{color:#fff}
       <div class="stat"><b>98</b><span>B2B conversations — King Machine</span></div>
       <div class="stat"><b>30+</b><span>Campaigns documented in this portfolio</span></div>
     </div>
+    </div>
+    <figure class="hero-photo"><img src="assets/mostafa-photo.jpg" alt="Mostafa Mahmoud — Media Buyer" /><figcaption>Mostafa Mahmoud — Media Buyer</figcaption></figure>
   </div>
 </div>
 
@@ -258,6 +289,7 @@ footer a{color:#fff}
         <span class="tag tag-tiktok">TikTok · Sales &amp; Conversion — Featured Case</span>
         <h3>Herb &amp; Oil (عشبة وزيت) — TikTok Sales Campaigns</h3>
         <div class="meta">Products: Green Apple weight-loss · Mouth Shot mouthwash capsules</div>
+        <div class="case-shots"><figure><a href="assets/slides/slide-06.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-06.jpg" alt="Herb and Oil (عشبة وزيت) — TikTok Sales Campaigns — portfolio slide 6" /></a><figcaption>Herb and Oil (عشبة وزيت) — TikTok Sales Campaigns · Slide 6 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-07.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-07.jpg" alt="Herb and Oil (عشبة وزيت) — TikTok Sales Campaigns — portfolio slide 7" /></a><figcaption>Herb and Oil (عشبة وزيت) — TikTok Sales Campaigns · Slide 7 — click to enlarge</figcaption></figure></div>
         <p>I ran TikTok Ads for the Herb &amp; Oil e-commerce website. The old website had technical and conversion issues and purchases were almost inactive before launch. After analyzing the funnel and user behavior, we found that website speed, UX, checkout flow and tracking problems were hurting the Conversion Rate, raising CPA and destabilizing Pixel data. We continuously tested creatives, audiences and retargeting while fixing website issues — and despite the limitations, the campaigns proved strong demand.</p>
         <p>In the follow-up test, Ad Group 1 was the clear winner: 17 purchases at 9.35 SAR cost per purchase with a ROAS of 29.28, generating 4,654.64 SAR in value — while other ad groups were weaker, confirming that creative and audience optimization was the key. With the new website, the opportunity for scaling is much stronger.</p>
         <div class="metrics">
@@ -274,6 +306,7 @@ footer a{color:#fff}
         <span class="tag tag-tiktok">TikTok · Conversion</span>
         <h3>Medical Skincare Product — Kuwait</h3>
         <div class="meta">Conversion-optimized · Results within 2 hours of launch</div>
+        <figure><a href="assets/slides/slide-11.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-11.jpg" alt="Medical Skincare Product — Kuwait — portfolio slide 11" /></a><figcaption>Medical Skincare Product — Kuwait · Slide 11 — click to enlarge</figcaption></figure>
         <p>A TikTok ads campaign targeting Kuwait for a medical skincare product, optimized for conversions — with results achieved within just two hours of launching the ad.</p>
       </article>
 
@@ -281,6 +314,7 @@ footer a{color:#fff}
         <span class="tag tag-tiktok">TikTok · Reach</span>
         <h3>Dermatologist — Riyadh, Saudi Arabia</h3>
         <div class="meta">Reach generation · 1-hour &amp; 1-day results documented</div>
+        <div class="case-shots"><figure><a href="assets/slides/slide-09.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-09.jpg" alt="Dermatologist — Riyadh, Saudi Arabia — portfolio slide 9" /></a><figcaption>Dermatologist — Riyadh, Saudi Arabia · Slide 9 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-13.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-13.jpg" alt="Dermatologist — Riyadh, Saudi Arabia — portfolio slide 13" /></a><figcaption>Dermatologist — Riyadh, Saudi Arabia · Slide 13 — click to enlarge</figcaption></figure></div>
         <p>TikTok reach campaigns for a dermatologist in Riyadh, with performance documented after just one hour and after one day of launching the ads.</p>
       </article>
 
@@ -288,6 +322,7 @@ footer a{color:#fff}
         <span class="tag tag-tiktok">TikTok · Lead Generation</span>
         <h3>Dermatologist Leads — Riyadh</h3>
         <div class="meta">Lead generation · 5-hour results</div>
+        <figure><a href="assets/slides/slide-16.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-16.jpg" alt="Dermatologist Leads — Riyadh — portfolio slide 16" /></a><figcaption>Dermatologist Leads — Riyadh · Slide 16 — click to enlarge</figcaption></figure>
         <p>TikTok lead generation campaign targeting Riyadh, Saudi Arabia for a dermatologist, generating leads within the first hours of launch.</p>
       </article>
 
@@ -295,6 +330,7 @@ footer a{color:#fff}
         <span class="tag tag-tiktok">TikTok · E-commerce</span>
         <h3>E-commerce Campaigns</h3>
         <div class="meta">Online stores · Easy Order &amp; Shopify</div>
+        <figure><a href="assets/slides/slide-17.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-17.jpg" alt="E-commerce Campaigns — portfolio slide 17" /></a><figcaption>E-commerce Campaigns · Slide 17 — click to enlarge</figcaption></figure>
         <p>Performance-focused e-commerce campaigns tailored to online businesses, run across Easy Order and Shopify stores with continuous creative and audience testing.</p>
       </article>
 
@@ -302,6 +338,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Sales / Messaging — Featured Case</span>
         <h3>King Machine — B2B Messaging Campaign</h3>
         <div class="meta">Liquid filling machines for factories · Pure B2B market</div>
+        <figure><a href="assets/slides/slide-21.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-21.jpg" alt="King Machine — B2B Messaging Campaign — portfolio slide 21" /></a><figcaption>King Machine — B2B Messaging Campaign · Slide 21 — click to enlarge</figcaption></figure>
         <p>A challenging campaign: reaching decision-makers, a technical product, and little content to build on. We refined the audience to relevant factory segments and repositioned the offer from “selling machines” to business value — efficiency, less waste, lower costs. With direct sales messaging focused on pain points and ROI, and multiple hooks tested, the messaging-objective campaign started direct conversations with qualified leads.</p>
         <div class="metrics">
           <span class="metric"><b>98 conversations</b></span>
@@ -314,6 +351,7 @@ footer a{color:#fff}
         <span class="tag tag-meta">Meta · Lead Generation — Featured Case</span>
         <h3>Travel &amp; Tourism Lead Generation — Riyadh</h3>
         <div class="meta">Duration: 1 day · Qualified travel leads &amp; partnerships</div>
+        <figure><a href="assets/slides/slide-22.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-22.jpg" alt="Travel and Tourism Lead Generation — Riyadh — portfolio slide 22" /></a><figcaption>Travel and Tourism Lead Generation — Riyadh · Slide 22 — click to enlarge</figcaption></figure>
         <p>A one-day lead generation campaign targeting Riyadh to generate qualified travel leads and build potential partnerships, using clear messaging and direct calls to action. It achieved high reach and strong engagement with 100% real leads showing genuine travel interest. The key lesson: the lead form needed better qualification questions — insights that were used to optimize future forms, filtering, and the funnel for scaling in travel &amp; tourism.</p>
         <div class="metrics"><span class="metric"><b>100% real leads</b></span><span class="metric">Market <b>Riyadh</b></span></div>
       </article>
@@ -322,6 +360,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Sales / Messages</span>
         <h3>Umrah Bookings — Arabs in Turkey</h3>
         <div class="meta">Duration: 1 day</div>
+        <figure><a href="assets/slides/slide-27.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-27.jpg" alt="Umrah Bookings — Arabs in Turkey — portfolio slide 27" /></a><figcaption>Umrah Bookings — Arabs in Turkey · Slide 27 — click to enlarge</figcaption></figure>
         <p>Message campaign generating a high volume of direct messages from Arabs residing in Turkey interested in Umrah packages — resulting in confirmed Umrah bookings within 24 hours.</p>
       </article>
 
@@ -329,6 +368,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Sales / Messages</span>
         <h3>Mama's Kitchen</h3>
         <div class="meta">Duration: 1 day</div>
+        <figure><a href="assets/slides/slide-28.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-28.jpg" alt="Mama's Kitchen — portfolio slide 28" /></a><figcaption>Mama's Kitchen · Slide 28 — click to enlarge</figcaption></figure>
         <p>Message campaign driving a large number of direct messages within one day, leading to actual sales of the special meal offers and boosting brand visibility.</p>
       </article>
 
@@ -336,6 +376,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Sales / Messages</span>
         <h3>Al-Salam Timber Trading</h3>
         <div class="meta">Duration: 1 day · Wood trading sector</div>
+        <figure><a href="assets/slides/slide-29.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-29.jpg" alt="Al-Salam Timber Trading — portfolio slide 29" /></a><figcaption>Al-Salam Timber Trading · Slide 29 — click to enlarge</figcaption></figure>
         <p>Message campaign generating a high volume of inquiries about timber products within one day — resulting in serious inquiries and confirmed sales.</p>
       </article>
 
@@ -343,6 +384,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Engagement + Messages</span>
         <h3>LOLY COTTON — Sold Out in One Day</h3>
         <div class="meta">Duration: 1 day</div>
+        <div class="case-shots"><figure><a href="assets/slides/slide-30.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-30.jpg" alt="LOLY COTTON — Sold Out in One Day — portfolio slide 30" /></a><figcaption>LOLY COTTON — Sold Out in One Day · Slide 30 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-26.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-26.jpg" alt="LOLY COTTON — Sold Out in One Day — portfolio slide 26" /></a><figcaption>LOLY COTTON — Sold Out in One Day · Slide 26 — click to enlarge</figcaption></figure></div>
         <p>Message and engagement campaigns for LOLY COTTON that generated a large number of incoming messages within one day with strong interest in products and offers — the featured product's stock was completely sold out during the campaign.</p>
         <div class="metrics"><span class="metric">Result <b>Sold out</b></span></div>
       </article>
@@ -351,6 +393,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Messaging</span>
         <h3>Restaurant Growth — Saudi Arabia 🇸🇦</h3>
         <div class="meta">Status: Ongoing / active campaign</div>
+        <figure><a href="assets/slides/slide-24.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-24.jpg" alt="Restaurant Growth — Saudi Arabia 🇸🇦 — portfolio slide 24" /></a><figcaption>Restaurant Growth — Saudi Arabia 🇸🇦 · Slide 24 — click to enlarge</figcaption></figure>
         <p>Targeted content strategy combined with a compelling promotional offer to bring back foot traffic — resulting in a noticeable increase in restaurant visits, improved engagement, and a positive impact on sales.</p>
       </article>
 
@@ -358,6 +401,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Awareness</span>
         <h3>Dermatology Awareness — Riyadh</h3>
         <div class="meta">Duration: 1 day</div>
+        <figure><a href="assets/slides/slide-20.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-20.jpg" alt="Dermatology Awareness — Riyadh — portfolio slide 20" /></a><figcaption>Dermatology Awareness — Riyadh · Slide 20 — click to enlarge</figcaption></figure>
         <p>Objective: promote dermatologist services and increase bookings. Results: high reach, significant engagement, and a noticeable increase in bookings.</p>
       </article>
 
@@ -365,6 +409,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Engagement</span>
         <h3>Dermatology — Kuwait</h3>
         <div class="meta">Duration: 2 days</div>
+        <figure><a href="assets/slides/slide-23.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-23.jpg" alt="Dermatology — Kuwait — portfolio slide 23" /></a><figcaption>Dermatology — Kuwait · Slide 23 — click to enlarge</figcaption></figure>
         <p>Awareness and engagement campaign for dermatology services in Kuwait — high reach and bookings, performing especially well thanks to strong demand in the cosmetics field and effective e-commerce strategies. 🚀</p>
       </article>
 
@@ -372,6 +417,7 @@ footer a{color:#fff}
         <span class="tag tag-fb">Facebook · Campaigns in Kuwait</span>
         <h3>Campaigns in Kuwait</h3>
         <div class="meta">Multiple campaigns · Kuwait market</div>
+        <figure><a href="assets/slides/slide-25.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-25.jpg" alt="Campaigns in Kuwait — portfolio slide 25" /></a><figcaption>Campaigns in Kuwait · Slide 25 — click to enlarge</figcaption></figure>
         <p>A dedicated set of campaigns run for the Kuwait market across awareness, engagement and conversion objectives.</p>
       </article>
 
@@ -379,6 +425,7 @@ footer a{color:#fff}
         <span class="tag tag-insta">Instagram · Awareness</span>
         <h3>Dermatology Awareness — Riyadh</h3>
         <div class="meta">Duration: 4 days · Instagram campaign</div>
+        <figure><a href="assets/slides/slide-18.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-18.jpg" alt="Dermatology Awareness — Riyadh — portfolio slide 18" /></a><figcaption>Dermatology Awareness — Riyadh · Slide 18 — click to enlarge</figcaption></figure>
         <p>Objective: promote dermatologist services and increase bookings. Results: high reach, significant engagement, and a noticeable increase in bookings.</p>
       </article>
 
@@ -386,6 +433,7 @@ footer a{color:#fff}
         <span class="tag tag-insta">Instagram · Awareness</span>
         <h3>Dermatology Awareness — Egypt</h3>
         <div class="meta">Duration: 3 days</div>
+        <figure><a href="assets/slides/slide-19.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-19.jpg" alt="Dermatology Awareness — Egypt — portfolio slide 19" /></a><figcaption>Dermatology Awareness — Egypt · Slide 19 — click to enlarge</figcaption></figure>
         <p>Objective: promote dermatologist services and increase bookings. Results: high reach, significant engagement, and a noticeable increase in bookings.</p>
       </article>
 
@@ -393,6 +441,7 @@ footer a{color:#fff}
         <span class="tag tag-insta">Instagram · Awareness — Reels</span>
         <h3>Dermatologist — Saudi Arabia (Reels)</h3>
         <div class="meta">Instagram Reels · 1-day results</div>
+        <figure><a href="assets/slides/slide-32.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-32.jpg" alt="Dermatologist — Saudi Arabia (Reels) — portfolio slide 32" /></a><figcaption>Dermatologist — Saudi Arabia (Reels) · Slide 32 — click to enlarge</figcaption></figure>
         <p>Social media awareness campaign in Saudi Arabia using Instagram Reels to promote dermatologist services — high reach, increased engagement through interactive content, and a significant boost in bookings.</p>
       </article>
 
@@ -400,6 +449,7 @@ footer a{color:#fff}
         <span class="tag tag-insta">Instagram · Engagement — Reels</span>
         <h3>Restaurant — Bahrain</h3>
         <div class="meta">Results within 2 hours</div>
+        <figure><a href="assets/slides/slide-34.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-34.jpg" alt="Restaurant — Bahrain — portfolio slide 34" /></a><figcaption>Restaurant — Bahrain · Slide 34 — click to enlarge</figcaption></figure>
         <p>Engagement campaign in Bahrain via Instagram Reels: high interaction within just two hours, a significant rise in customer interest and restaurant visits, and low cost per result maximizing budget efficiency. ✅</p>
       </article>
 
@@ -407,11 +457,12 @@ footer a{color:#fff}
         <span class="tag tag-insta">Instagram · Engagement — Reels</span>
         <h3>Fashion Brand — Egypt · Abdulrahman Hegazy</h3>
         <div class="meta">Results within 2 hours</div>
+        <figure><a href="assets/slides/slide-35.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-35.jpg" alt="Fashion Brand — Egypt · Abdulrahman Hegazy — portfolio slide 35" /></a><figcaption>Fashion Brand — Egypt · Abdulrahman Hegazy · Slide 35 — click to enlarge</figcaption></figure>
         <p>Engagement campaign for a fashion brand using trendy, visually appealing Reels content — high interaction within two hours, a notable rise in profile visits, and low cost per result. ✅</p>
       </article>
 
     </div>
-    <p style="color:var(--muted);font-size:.92rem;margin-top:20px">Full dashboard screenshots for each campaign are in the original presentation: <a href="https://www.canva.com/design/DAGY5fzIl6I/pOLJYZda9rHqY0AVXl_ETA/view?utm_content=DAGY5fzIl6I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h36b82ab5fc" target="_blank" rel="noopener"><strong>View the full Canva portfolio (50 slides) ↗</strong></a></p>
+    <p style="color:var(--muted);font-size:.92rem;margin-top:20px">Dashboard screenshots from the original portfolio are shown in each case above — click any screenshot to enlarge it. Full presentation: <a href="https://www.canva.com/design/DAGY5fzIl6I/pOLJYZda9rHqY0AVXl_ETA/view?utm_content=DAGY5fzIl6I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h36b82ab5fc" target="_blank" rel="noopener"><strong>View the full Canva portfolio (50 slides) ↗</strong></a></p>
   </div>
 </section>
 
@@ -428,6 +479,7 @@ footer a{color:#fff}
           <a class="btn btn-outline" href="https://docs.google.com/presentation/d/18p4yB_u2zeRm77seSX8xwzKnXAuCuRxl/edit?slide=id.p1#slide=id.p1" target="_blank" rel="noopener">Google Slides ↗</a>
           <a class="btn btn-outline" href="https://drive.google.com/file/d/1Sf1m8yU4eKhAQ-ui2FQSesN7RIDg4VfL/view?usp=drive_link" target="_blank" rel="noopener">Google Drive File ↗</a>
         </div>
+        <figure><a href="assets/slides/slide-38.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-38.jpg" alt="Content Strategy — portfolio slide 38" /></a><figcaption>Content Strategy · Slide 38 — click to enlarge</figcaption></figure>
       </div>
       <div class="about-card">
         <h3>How I work</h3>
@@ -457,6 +509,7 @@ footer a{color:#fff}
       <div class="tl-item"><h3>E-commerce Platforms — Easy Order &amp; Shopify</h3><p>Experience running performance-focused campaigns for stores on Easy Order and Shopify, including funnel and checkout optimization insights.</p></div>
       <div class="tl-item"><h3>Student — Information Technology Institute (ITI), Zagazig</h3><p>Currently expanding my skills and knowledge in the digital marketing field at ITI Zagazig.</p></div>
     </div>
+    <div class="shot" style="margin-top:24px"><figure><a href="assets/slides/slide-40.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-40.jpg" alt="Experienced Media Buyer — Ecomerg, Branoid, DAZ, Raketbe — portfolio slide 40" /></a><figcaption>Experienced Media Buyer — Ecomerg, Branoid, DAZ, Raketbe · Slide 40 — click to enlarge</figcaption></figure></div>
   </div>
 </section>
 
@@ -483,12 +536,48 @@ footer a{color:#fff}
       <a class="partner" href="https://www.tiktok.com/@fordesign_bic" target="_blank" rel="noopener"><b>For Design BIC</b><span>TikTok · @fordesign_bic</span></a>
     </div>
 
+    <div class="gallery" style="margin-top:24px"><figure><a href="assets/slides/slide-41.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-41.jpg" alt="Partners in Success — portfolio slide 41" /></a><figcaption>Partners in Success · Slide 41</figcaption></figure><figure><a href="assets/slides/slide-42.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-42.jpg" alt="Partners in Success — portfolio slide 42" /></a><figcaption>Partners in Success · Slide 42</figcaption></figure><figure><a href="assets/slides/slide-43.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-43.jpg" alt="Partners in Success — portfolio slide 43" /></a><figcaption>Partners in Success · Slide 43</figcaption></figure></div>
     <div style="margin-top:44px">
       <div class="sec-head" style="margin-bottom:16px">
         <div class="kicker">Testimonials</div>
         <h2 style="font-size:1.7rem">What People Are Saying</h2>
       </div>
-      <div class="notice">💬 The testimonial screenshots are presented as images in the original portfolio (slides 44–49). You can read them in full here: <a href="https://www.canva.com/design/DAGY5fzIl6I/pOLJYZda9rHqY0AVXl_ETA/view?utm_content=DAGY5fzIl6I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h36b82ab5fc" target="_blank" rel="noopener"><strong>Open the Canva portfolio ↗</strong></a></div>
+      <div class="shot"><figure><a href="assets/slides/slide-44.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-44.jpg" alt="What People Are Saying — testimonial screenshots — portfolio slide 44" /></a><figcaption>What People Are Saying — testimonial screenshots · Slide 44 — click to enlarge</figcaption></figure></div><h3 style="margin:28px 0 14px">Certificates</h3><div class="gallery"><figure><a href="assets/slides/slide-45.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-45.jpg" alt="Certificate — portfolio slide 45" /></a><figcaption>Certificate · Slide 45 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-46.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-46.jpg" alt="Certificate — portfolio slide 46" /></a><figcaption>Certificate · Slide 46 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-47.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-47.jpg" alt="Certificate — portfolio slide 47" /></a><figcaption>Certificate · Slide 47 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-48.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-48.jpg" alt="Certificate — portfolio slide 48" /></a><figcaption>Certificate · Slide 48 — click to enlarge</figcaption></figure><figure><a href="assets/slides/slide-49.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-49.jpg" alt="Certificate — portfolio slide 49" /></a><figcaption>Certificate · Slide 49 — click to enlarge</figcaption></figure></div><p style="color:var(--muted);font-size:.92rem;margin-top:16px">Original portfolio: <a href="https://www.canva.com/design/DAGY5fzIl6I/pOLJYZda9rHqY0AVXl_ETA/view?utm_content=DAGY5fzIl6I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h36b82ab5fc" target="_blank" rel="noopener"><strong>Open the Canva portfolio ↗</strong></a></p>
+    </div>
+  </div>
+</section>
+
+
+<!-- FULL PORTFOLIO GALLERY -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Portfolio Gallery</div>
+      <h2>All 50 portfolio slides</h2>
+      <p>My photo, campaign dashboard screenshots, partners, testimonials and certificates — exactly as in my Canva portfolio. Click any slide to enlarge it.</p>
+    </div>
+    <div class="gallery"><figure><a href="assets/slides/slide-01.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-01.jpg" alt="Mostafa Mahmoud portfolio slide 1" /></a><figcaption>Slide 1</figcaption></figure><figure><a href="assets/slides/slide-02.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-02.jpg" alt="Mostafa Mahmoud portfolio slide 2" /></a><figcaption>Slide 2</figcaption></figure><figure><a href="assets/slides/slide-03.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-03.jpg" alt="Mostafa Mahmoud portfolio slide 3" /></a><figcaption>Slide 3</figcaption></figure><figure><a href="assets/slides/slide-04.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-04.jpg" alt="Mostafa Mahmoud portfolio slide 4" /></a><figcaption>Slide 4</figcaption></figure><figure><a href="assets/slides/slide-05.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-05.jpg" alt="Mostafa Mahmoud portfolio slide 5" /></a><figcaption>Slide 5</figcaption></figure><figure><a href="assets/slides/slide-06.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-06.jpg" alt="Mostafa Mahmoud portfolio slide 6" /></a><figcaption>Slide 6</figcaption></figure><figure><a href="assets/slides/slide-07.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-07.jpg" alt="Mostafa Mahmoud portfolio slide 7" /></a><figcaption>Slide 7</figcaption></figure><figure><a href="assets/slides/slide-08.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-08.jpg" alt="Mostafa Mahmoud portfolio slide 8" /></a><figcaption>Slide 8</figcaption></figure><figure><a href="assets/slides/slide-09.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-09.jpg" alt="Mostafa Mahmoud portfolio slide 9" /></a><figcaption>Slide 9</figcaption></figure><figure><a href="assets/slides/slide-10.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-10.jpg" alt="Mostafa Mahmoud portfolio slide 10" /></a><figcaption>Slide 10</figcaption></figure><figure><a href="assets/slides/slide-11.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-11.jpg" alt="Mostafa Mahmoud portfolio slide 11" /></a><figcaption>Slide 11</figcaption></figure><figure><a href="assets/slides/slide-12.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-12.jpg" alt="Mostafa Mahmoud portfolio slide 12" /></a><figcaption>Slide 12</figcaption></figure><figure><a href="assets/slides/slide-13.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-13.jpg" alt="Mostafa Mahmoud portfolio slide 13" /></a><figcaption>Slide 13</figcaption></figure><figure><a href="assets/slides/slide-14.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-14.jpg" alt="Mostafa Mahmoud portfolio slide 14" /></a><figcaption>Slide 14</figcaption></figure><figure><a href="assets/slides/slide-15.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-15.jpg" alt="Mostafa Mahmoud portfolio slide 15" /></a><figcaption>Slide 15</figcaption></figure><figure><a href="assets/slides/slide-16.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-16.jpg" alt="Mostafa Mahmoud portfolio slide 16" /></a><figcaption>Slide 16</figcaption></figure><figure><a href="assets/slides/slide-17.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-17.jpg" alt="Mostafa Mahmoud portfolio slide 17" /></a><figcaption>Slide 17</figcaption></figure><figure><a href="assets/slides/slide-18.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-18.jpg" alt="Mostafa Mahmoud portfolio slide 18" /></a><figcaption>Slide 18</figcaption></figure><figure><a href="assets/slides/slide-19.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-19.jpg" alt="Mostafa Mahmoud portfolio slide 19" /></a><figcaption>Slide 19</figcaption></figure><figure><a href="assets/slides/slide-20.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-20.jpg" alt="Mostafa Mahmoud portfolio slide 20" /></a><figcaption>Slide 20</figcaption></figure><figure><a href="assets/slides/slide-21.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-21.jpg" alt="Mostafa Mahmoud portfolio slide 21" /></a><figcaption>Slide 21</figcaption></figure><figure><a href="assets/slides/slide-22.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-22.jpg" alt="Mostafa Mahmoud portfolio slide 22" /></a><figcaption>Slide 22</figcaption></figure><figure><a href="assets/slides/slide-23.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-23.jpg" alt="Mostafa Mahmoud portfolio slide 23" /></a><figcaption>Slide 23</figcaption></figure><figure><a href="assets/slides/slide-24.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-24.jpg" alt="Mostafa Mahmoud portfolio slide 24" /></a><figcaption>Slide 24</figcaption></figure><figure><a href="assets/slides/slide-25.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-25.jpg" alt="Mostafa Mahmoud portfolio slide 25" /></a><figcaption>Slide 25</figcaption></figure><figure><a href="assets/slides/slide-26.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-26.jpg" alt="Mostafa Mahmoud portfolio slide 26" /></a><figcaption>Slide 26</figcaption></figure><figure><a href="assets/slides/slide-27.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-27.jpg" alt="Mostafa Mahmoud portfolio slide 27" /></a><figcaption>Slide 27</figcaption></figure><figure><a href="assets/slides/slide-28.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-28.jpg" alt="Mostafa Mahmoud portfolio slide 28" /></a><figcaption>Slide 28</figcaption></figure><figure><a href="assets/slides/slide-29.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-29.jpg" alt="Mostafa Mahmoud portfolio slide 29" /></a><figcaption>Slide 29</figcaption></figure><figure><a href="assets/slides/slide-30.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-30.jpg" alt="Mostafa Mahmoud portfolio slide 30" /></a><figcaption>Slide 30</figcaption></figure><figure><a href="assets/slides/slide-31.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-31.jpg" alt="Mostafa Mahmoud portfolio slide 31" /></a><figcaption>Slide 31</figcaption></figure><figure><a href="assets/slides/slide-32.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-32.jpg" alt="Mostafa Mahmoud portfolio slide 32" /></a><figcaption>Slide 32</figcaption></figure><figure><a href="assets/slides/slide-33.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-33.jpg" alt="Mostafa Mahmoud portfolio slide 33" /></a><figcaption>Slide 33</figcaption></figure><figure><a href="assets/slides/slide-34.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-34.jpg" alt="Mostafa Mahmoud portfolio slide 34" /></a><figcaption>Slide 34</figcaption></figure><figure><a href="assets/slides/slide-35.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-35.jpg" alt="Mostafa Mahmoud portfolio slide 35" /></a><figcaption>Slide 35</figcaption></figure><figure><a href="assets/slides/slide-36.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-36.jpg" alt="Mostafa Mahmoud portfolio slide 36" /></a><figcaption>Slide 36</figcaption></figure><figure><a href="assets/slides/slide-37.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-37.jpg" alt="Mostafa Mahmoud portfolio slide 37" /></a><figcaption>Slide 37</figcaption></figure><figure><a href="assets/slides/slide-38.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-38.jpg" alt="Mostafa Mahmoud portfolio slide 38" /></a><figcaption>Slide 38</figcaption></figure><figure><a href="assets/slides/slide-39.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-39.jpg" alt="Mostafa Mahmoud portfolio slide 39" /></a><figcaption>Slide 39</figcaption></figure><figure><a href="assets/slides/slide-40.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-40.jpg" alt="Mostafa Mahmoud portfolio slide 40" /></a><figcaption>Slide 40</figcaption></figure><figure><a href="assets/slides/slide-41.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-41.jpg" alt="Mostafa Mahmoud portfolio slide 41" /></a><figcaption>Slide 41</figcaption></figure><figure><a href="assets/slides/slide-42.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-42.jpg" alt="Mostafa Mahmoud portfolio slide 42" /></a><figcaption>Slide 42</figcaption></figure><figure><a href="assets/slides/slide-43.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-43.jpg" alt="Mostafa Mahmoud portfolio slide 43" /></a><figcaption>Slide 43</figcaption></figure><figure><a href="assets/slides/slide-44.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-44.jpg" alt="Mostafa Mahmoud portfolio slide 44" /></a><figcaption>Slide 44</figcaption></figure><figure><a href="assets/slides/slide-45.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-45.jpg" alt="Mostafa Mahmoud portfolio slide 45" /></a><figcaption>Slide 45</figcaption></figure><figure><a href="assets/slides/slide-46.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-46.jpg" alt="Mostafa Mahmoud portfolio slide 46" /></a><figcaption>Slide 46</figcaption></figure><figure><a href="assets/slides/slide-47.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-47.jpg" alt="Mostafa Mahmoud portfolio slide 47" /></a><figcaption>Slide 47</figcaption></figure><figure><a href="assets/slides/slide-48.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-48.jpg" alt="Mostafa Mahmoud portfolio slide 48" /></a><figcaption>Slide 48</figcaption></figure><figure><a href="assets/slides/slide-49.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-49.jpg" alt="Mostafa Mahmoud portfolio slide 49" /></a><figcaption>Slide 49</figcaption></figure><figure><a href="assets/slides/slide-50.jpg" target="_blank" rel="noopener"><img loading="lazy" src="assets/slides/slide-50.jpg" alt="Mostafa Mahmoud portfolio slide 50" /></a><figcaption>Slide 50</figcaption></figure></div>
+  </div>
+</section>
+
+<!-- LINKS & FILES -->
+<section id="links" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Links &amp; Files</div>
+      <h2>Portfolio links &amp; files</h2>
+      <p>Open or download my portfolio files, and reach me directly.</p>
+    </div>
+    <div class="links-grid">
+      <a class="link-card" href="assets/mostafa-mahmoud-portfolio.pdf" target="_blank" rel="noopener"><b>📄 Portfolio PDF — 50 slides</b><span>Download / open the full portfolio file</span></a>
+      <a class="link-card" href="https://www.canva.com/design/DAGY5fzIl6I/pOLJYZda9rHqY0AVXl_ETA/view?utm_content=DAGY5fzIl6I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h36b82ab5fc" target="_blank" rel="noopener"><b>🎨 Canva Portfolio</b><span>Full 50-slide portfolio on Canva ↗</span></a>
+      <a class="link-card" href="https://www.canva.com/design/DAHAzte2gdY/GzD4mnX3sFJilhQNcPEbjw/view?utm_content=DAHAzte2gdY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=haed7946749" target="_blank" rel="noopener"><b>🧭 Content Strategy — Canva</b><span>Content strategy presentation ↗</span></a>
+      <a class="link-card" href="https://docs.google.com/presentation/d/18p4yB_u2zeRm77seSX8xwzKnXAuCuRxl/edit?slide=id.p1#slide=id.p1" target="_blank" rel="noopener"><b>📊 Google Slides Presentation</b><span>Open the presentation ↗</span></a>
+      <a class="link-card" href="https://drive.google.com/file/d/1Sf1m8yU4eKhAQ-ui2FQSesN7RIDg4VfL/view?usp=drive_link" target="_blank" rel="noopener"><b>📁 Google Drive File</b><span>Open the file on Google Drive ↗</span></a>
+      <a class="link-card" href="https://www.linkedin.com/in/mostafa-mahmoud1-/" target="_blank" rel="noopener"><b>in LinkedIn</b><span>linkedin.com/in/mostafa-mahmoud1- ↗</span></a>
+      <a class="link-card" href="https://www.facebook.com/mostafa.mahmoud.767819" target="_blank" rel="noopener"><b>f Facebook</b><span>facebook.com/mostafa.mahmoud.767819 ↗</span></a>
+      <a class="link-card" href="https://wa.me/201554243859" target="_blank" rel="noopener"><b>✆ WhatsApp</b><span>0155 424 3859 — chat now ↗</span></a>
+      <a class="link-card" href="mailto:moma3072002@gmail.com"><b>✉ Email</b><span>moma3072002@gmail.com</span></a>
     </div>
   </div>
 </section>
@@ -501,6 +590,7 @@ footer a{color:#fff}
       <h2>Let's grow your business</h2>
       <p>Ready to launch campaigns that deliver measurable results? Get in touch — I reply on WhatsApp fastest.</p>
     </div>
+    <figure class="hero-photo" style="max-width:280px;margin:0 0 26px"><img loading="lazy" src="assets/mostafa-photo.jpg" alt="Mostafa Mahmoud" /><figcaption>Mostafa Mahmoud — Mit Ghamr, Dakahlia, Egypt</figcaption></figure>
     <div class="contact-grid">
       <div class="contact-card"><h3>📍 Location</h3><p style="margin:0">Mostafa Mahmoud<br>Mit Ghamr — Dakahlia Governorate, Egypt</p></div>
       <div class="contact-card"><h3>✆ Phone / WhatsApp</h3><a href="https://wa.me/201554243859" target="_blank" rel="noopener">0155 424 3859 — Chat on WhatsApp ↗</a></div>
